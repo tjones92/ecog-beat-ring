@@ -1,0 +1,11 @@
+{
+ "sample_rate_hz": 44100,
+ "duration_s": 190.72,
+ "bpm_whole": 99.74,
+ "bpm_20s_windows_median": 100.17,
+ "bpm_20s_windows_range": [
+  64.31,
+  195.55
+ ],
+ "beats_estimate": 317
+}

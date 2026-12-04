@@ -1,0 +1,17 @@
+{
+ "frozen": "2026-12-03",
+ "note": "see phase1/FROZEN.md",
+ "sha256": {
+  "phase1/FROZEN.md": "bb16b37cf93189b756c8a199bd535a631cd94e8972403178268fffbaf520aad9",
+  "phase1/core.py": "d8c039f29d442e4ae27e6ece9b03b1fca2734d0effd241fa5282ce6ae26ec61d",
+  "phase1/p1core_project1.py": "4869f32f568cbfc6215d24b884490718f9d581aff973c6e7b1e9d341bb767781",
+  "phase1/contrasts.py": "cf0178714aaa7a5beca2481ffa0ae44133bc59a49ab0184a0f274a3a4f5ca153",
+  "phase1/contrasts_ext.py": "fcf49cc8bfe2be159869184f1259d9d76af6efdedf2fdbb3e97ae04d296c2997",
+  "phase1/flagged_channels.csv": "dfad74b3c1ff87aa026df49514bfa1c77164012cfc83da03b91fb3a525f654db",
+  "phase0/bellier_beatgrid.csv": "25e4a8a9a9a592da814b5b3188cb07c9ff6da7b05c651923f7f0a83375d0927f",
+  "phase0/bellier_hfa_channels.csv": "8c73690cf8ae0a81db171c671fe497ef1b6f866c0315eee15be5cbb1b119ed6c",
+  "phase2/run_phase2.py": "903011c04fab21455510c76566a82305f2c981f43e031b60aa7c332c7beacdf2",
+  "data/raw/bellier/manifest_hfa.txt": "3b669f1866ed8038fd55cfebcb8820f457b33b031af908f46de3a2fa617ca522",
+  "wall1.mid": "be01e41e4c5c63bf5a078105d75198920aefb0b5980f1fa2e60cbf2e4416372f"
+ }
+}

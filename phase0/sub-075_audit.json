@@ -1,0 +1,224 @@
+{
+ "subject": "sub-075",
+ "sessions": [
+  {
+   "session": "ses-1",
+   "duration_s": 936.0,
+   "n_channels": 62,
+   "n_bipolar": 60,
+   "other_channels": [
+    "POL DC01",
+    "POL DC02"
+   ],
+   "dc": {
+    "POL DC01": {
+     "min": -0.3779234659871211,
+     "max": 0.33400194494460894,
+     "n_unique": 1041
+    },
+    "POL DC02": {
+     "min": -0.06371955531479842,
+     "max": 0.015382459944456313,
+     "n_unique": 104
+    }
+   },
+   "event_counts": {
+    "401": 95,
+    "402": 95,
+    "501": 95
+   },
+   "complete_trials": 95,
+   "sequence_ok": true,
+   "tsv_electrodes": 128,
+   "tsv_status": {
+    "good": 86,
+    "bad": 42
+   },
+   "pairs_identical_to_ses1": true
+  },
+  {
+   "session": "ses-2",
+   "duration_s": 936.2,
+   "n_channels": 66,
+   "n_bipolar": 64,
+   "other_channels": [
+    "POL DC01",
+    "POL DC02"
+   ],
+   "dc": {
+    "POL DC01": {
+     "min": -0.3779234659871211,
+     "max": 0.33400194494460894,
+     "n_unique": 1041
+    },
+    "POL DC02": {
+     "min": -0.06371955531479842,
+     "max": 0.015382459944456313,
+     "n_unique": 104
+    }
+   },
+   "event_counts": {
+    "401": 95,
+    "402": 95,
+    "501": 95
+   },
+   "complete_trials": 95,
+   "sequence_ok": true,
+   "tsv_electrodes": 128,
+   "tsv_status": {
+    "good": 86,
+    "bad": 42
+   },
+   "pairs_identical_to_ses1": false
+  },
+  {
+   "session": "ses-3",
+   "duration_s": 936.3,
+   "n_channels": 49,
+   "n_bipolar": 47,
+   "other_channels": [
+    "POL DC01",
+    "POL DC02"
+   ],
+   "dc": {
+    "POL DC01": {
+     "min": -0.3779234659871211,
+     "max": 0.33400194494460894,
+     "n_unique": 1041
+    },
+    "POL DC02": {
+     "min": -0.06371955531479842,
+     "max": 0.015382459944456313,
+     "n_unique": 104
+    }
+   },
+   "event_counts": {
+    "401": 95,
+    "402": 95,
+    "501": 95
+   },
+   "complete_trials": 95,
+   "sequence_ok": true,
+   "tsv_electrodes": 128,
+   "tsv_status": {
+    "good": 86,
+    "bad": 42
+   },
+   "pairs_identical_to_ses1": false
+  }
+ ],
+ "sessions_share_identical_event_times": true,
+ "trials_rows_before_dedup": 285,
+ "unique_bipolar_channels": 171,
+ "trials_total": 95,
+ "stim_dur_s": {
+  "count": 95.0,
+  "mean": 1.795,
+  "std": 0.029,
+  "min": 1.764,
+  "25%": 1.777,
+  "50%": 1.786,
+  "75%": 1.804,
+  "max": 1.943
+ },
+ "rt_from_offset_s": {
+  "count": 95.0,
+  "mean": 1.822,
+  "std": 0.942,
+  "min": 0.563,
+  "25%": 1.056,
+  "50%": 1.688,
+  "75%": 2.39,
+  "max": 4.411
+ },
+ "pairs_by_region": {
+  "other": 93,
+  "precentral": 25,
+  "IFG": 23,
+  "STG": 15,
+  "medial-other": 10,
+  "SMA": 5
+ },
+ "pair_status": {
+  "good/good": 91,
+  "bad/bad": 50,
+  "bad/good": 17,
+  "good/bad": 13
+ },
+ "contact_dist_mm": {
+  "count": 171.0,
+  "mean": 11.9,
+  "std": 6.2,
+  "min": 2.9,
+  "25%": 6.9,
+  "50%": 10.0,
+  "75%": 16.2,
+  "max": 33.0
+ },
+ "monopolar_by_region": {
+  "other": 79,
+  "medial-other": 13,
+  "precentral": 13,
+  "STG": 9,
+  "IFG": 8,
+  "SMA": 6
+ },
+ "monopolar_status_by_region": {
+  "other|good": 51,
+  "other|bad": 28,
+  "medial-other|good": 13,
+  "precentral|good": 13,
+  "IFG|bad": 7,
+  "STG|good": 5,
+  "STG|bad": 4,
+  "SMA|good": 3,
+  "SMA|bad": 3,
+  "IFG|good": 1
+ },
+ "monopolar_in_any_pair": 128,
+ "line_noise_db_above_neighbours": {
+  "60": 0.6,
+  "120": 1.8,
+  "180": 1.5,
+  "240": 0.7
+ },
+ "emg_by_region_db": {
+  "IFG": {
+   "hg_stim": 0.20000000298023224,
+   "vh_stim": 0.03999999910593033,
+   "hg_resp": -0.15000000596046448,
+   "vh_resp": -0.05999999865889549
+  },
+  "SMA": {
+   "hg_stim": -0.05000000074505806,
+   "vh_stim": -0.009999999776482582,
+   "hg_resp": 1.440000057220459,
+   "vh_resp": 0.6100000143051147
+  },
+  "STG": {
+   "hg_stim": 0.49000000953674316,
+   "vh_stim": -0.4000000059604645,
+   "hg_resp": 1.9800000190734863,
+   "vh_resp": 0.6600000262260437
+  },
+  "medial-other": {
+   "hg_stim": -0.07000000029802322,
+   "vh_stim": 0.03999999910593033,
+   "hg_resp": -0.6399999856948853,
+   "vh_resp": -0.12999999523162842
+  },
+  "other": {
+   "hg_stim": 0.10000000149011612,
+   "vh_stim": -0.019999999552965164,
+   "hg_resp": 0.019999999552965164,
+   "vh_resp": -0.0
+  },
+  "precentral": {
+   "hg_stim": 0.10000000149011612,
+   "vh_stim": 0.05999999865889549,
+   "hg_resp": 0.25999999046325684,
+   "vh_resp": 0.1899999976158142
+  }
+ },
+ "pairs_vh_resp_gt_3db": []
+}

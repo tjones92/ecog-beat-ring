@@ -1,0 +1,935 @@
+{
+ "issues": [],
+ "totals": {
+  "n_patients": 29,
+  "n_ch": 2668,
+  "n_coords": 2668,
+  "n_clean": 2395,
+  "paper_clean": 2379,
+  "n_ref": 25,
+  "n_noisy": 98,
+  "n_epileptic": 151,
+  "n_nonfinite": 0,
+  "artifact_frac_mean": 0.01828963663288342,
+  "n_all_zero_ch": 0
+ },
+ "clean_by_region": {
+  "other": 1337,
+  "STG": 426,
+  "SMC": 389,
+  "IFG": 229,
+  "medial": 14
+ },
+ "scaling_clean": {
+  "mean": 0.05753435363260364,
+  "sd": 0.21611137385484092,
+  "median": 0.029462935923808928,
+  "mad": 0.1322382534993332
+ },
+ "stim": {
+  "thewall1_stim32.mat": [
+   [
+    "params",
+    [
+     1,
+     4
+    ],
+    "double"
+   ],
+   [
+    "stim32",
+    [
+     19072,
+     32
+    ],
+    "double"
+   ],
+   [
+    "CF32",
+    [
+     1,
+     32
+    ],
+    "double"
+   ]
+  ],
+  "thewall1_stim128.mat": [
+   [
+    "params",
+    [
+     1,
+     4
+    ],
+    "double"
+   ],
+   [
+    "stim128",
+    [
+     19072,
+     128
+    ],
+    "double"
+   ],
+   [
+    "CF128",
+    [
+     1,
+     128
+    ],
+    "double"
+   ]
+  ]
+ },
+ "block_length": {
+  "by_region": {
+   "IFG": {
+    "n": 229,
+    "median_cross_0.1_s": 0.23,
+    "median_cross_0.05_s": 0.37,
+    "p95_cross_0.05_s": 2.2219999999999986,
+    "median_ac_1beat": 0.03553435123030115,
+    "median_ac_1bar": 0.008925314239591359
+   },
+   "SMC": {
+    "n": 387,
+    "median_cross_0.1_s": 0.09,
+    "median_cross_0.05_s": 0.21,
+    "p95_cross_0.05_s": 2.937,
+    "median_ac_1beat": 0.02791450287348079,
+    "median_ac_1bar": 0.010926899283640629
+   },
+   "STG": {
+    "n": 425,
+    "median_cross_0.1_s": 0.2,
+    "median_cross_0.05_s": 0.38,
+    "p95_cross_0.05_s": 2.3479999999999994,
+    "median_ac_1beat": 0.04736042172258987,
+    "median_ac_1bar": 0.014730708222735317
+   },
+   "medial": {
+    "n": 14,
+    "median_cross_0.1_s": 0.14,
+    "median_cross_0.05_s": 0.195,
+    "p95_cross_0.05_s": 0.48,
+    "median_ac_1beat": 0.007543675212606872,
+    "median_ac_1bar": 0.016554577655391756
+   },
+   "other": {
+    "n": 1333,
+    "median_cross_0.1_s": 0.14,
+    "median_cross_0.05_s": 0.27,
+    "p95_cross_0.05_s": 1.8799999999999863,
+    "median_ac_1beat": 0.02820975806548896,
+    "median_ac_1bar": 0.010131301422284168
+   }
+  },
+  "p95_cross_0.05_all_s": 2.3065000000000007,
+  "n_clean_never_below_0.05_in_30s": 7,
+  "bar_s": 2.4120603015075375,
+  "min_block_bars_rule": 2,
+  "min_block_s": 4.824120603015075
+ },
+ "patients": [
+  {
+   "patient": 1,
+   "n_samp": 19072,
+   "n_ch": 64,
+   "n_coords": 64,
+   "fs": 100,
+   "laterality": "rh",
+   "ref": [],
+   "noisy": [
+    11,
+    12,
+    15,
+    34,
+    46
+   ],
+   "epileptic": [
+    4,
+    22,
+    56,
+    61
+   ],
+   "n_bad": 9,
+   "n_clean": 55,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.0,
+   "artifact_frac_any_ch_in_time": 0.0
+  },
+  {
+   "patient": 2,
+   "n_samp": 19072,
+   "n_ch": 64,
+   "n_coords": 64,
+   "fs": 100,
+   "laterality": "lh",
+   "ref": [],
+   "noisy": [],
+   "epileptic": [
+    7,
+    8,
+    9,
+    11,
+    12,
+    30,
+    43
+   ],
+   "n_bad": 7,
+   "n_clean": 57,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.0,
+   "artifact_frac_any_ch_in_time": 0.0
+  },
+  {
+   "patient": 3,
+   "n_samp": 19072,
+   "n_ch": 64,
+   "n_coords": 64,
+   "fs": 100,
+   "laterality": "rh",
+   "ref": [
+    57
+   ],
+   "noisy": [
+    35
+   ],
+   "epileptic": [
+    1,
+    6,
+    11,
+    16,
+    49,
+    50,
+    51,
+    54,
+    55,
+    56,
+    57,
+    60,
+    61,
+    62,
+    63
+   ],
+   "n_bad": 16,
+   "n_clean": 48,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.036047609060402684,
+   "artifact_frac_any_ch_in_time": 0.05767617449664429
+  },
+  {
+   "patient": 4,
+   "n_samp": 19072,
+   "n_ch": 99,
+   "n_coords": 99,
+   "fs": 100,
+   "laterality": "rh",
+   "ref": [
+    97
+   ],
+   "noisy": [
+    65
+   ],
+   "epileptic": [
+    67,
+    84,
+    86,
+    87,
+    89,
+    90,
+    92,
+    93,
+    95,
+    98
+   ],
+   "n_bad": 12,
+   "n_clean": 87,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.023171098569588502,
+   "artifact_frac_any_ch_in_time": 0.06554110738255034
+  },
+  {
+   "patient": 5,
+   "n_samp": 19072,
+   "n_ch": 93,
+   "n_coords": 93,
+   "fs": 100,
+   "laterality": "lh",
+   "ref": [
+    1
+   ],
+   "noisy": [
+    88,
+    89
+   ],
+   "epileptic": [
+    65,
+    66,
+    71,
+    72,
+    77,
+    82
+   ],
+   "n_bad": 9,
+   "n_clean": 84,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.00899252183012196,
+   "artifact_frac_any_ch_in_time": 0.028838087248322146
+  },
+  {
+   "patient": 6,
+   "n_samp": 19072,
+   "n_ch": 83,
+   "n_coords": 83,
+   "fs": 100,
+   "laterality": "lh",
+   "ref": [
+    41
+   ],
+   "noisy": [],
+   "epileptic": [],
+   "n_bad": 1,
+   "n_clean": 82,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.00012634430338804884,
+   "artifact_frac_any_ch_in_time": 0.010486577181208054
+  },
+  {
+   "patient": 7,
+   "n_samp": 19072,
+   "n_ch": 101,
+   "n_coords": 101,
+   "fs": 100,
+   "laterality": "lh",
+   "ref": [
+    75
+   ],
+   "noisy": [
+    7,
+    10,
+    22,
+    25,
+    58,
+    91
+   ],
+   "epileptic": [],
+   "n_bad": 7,
+   "n_clean": 94,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.0,
+   "artifact_frac_any_ch_in_time": 0.0
+  },
+  {
+   "patient": 8,
+   "n_samp": 19072,
+   "n_ch": 76,
+   "n_coords": 76,
+   "fs": 100,
+   "laterality": "lh",
+   "ref": [
+    1
+   ],
+   "noisy": [],
+   "epileptic": [
+    18,
+    21,
+    26,
+    27,
+    28,
+    29,
+    30,
+    35,
+    36,
+    41,
+    42,
+    43,
+    65,
+    66,
+    67
+   ],
+   "n_bad": 16,
+   "n_clean": 60,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.15022021812080538,
+   "artifact_frac_any_ch_in_time": 0.15022021812080538
+  },
+  {
+   "patient": 9,
+   "n_samp": 19072,
+   "n_ch": 109,
+   "n_coords": 109,
+   "fs": 100,
+   "laterality": "lh",
+   "ref": [
+    83
+   ],
+   "noisy": [
+    17,
+    65,
+    72,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+   ],
+   "epileptic": [
+    100,
+    101
+   ],
+   "n_bad": 12,
+   "n_clean": 97,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.004329320854627178,
+   "artifact_frac_any_ch_in_time": 0.010486577181208054
+  },
+  {
+   "patient": 10,
+   "n_samp": 19072,
+   "n_ch": 97,
+   "n_coords": 97,
+   "fs": 100,
+   "laterality": "lh",
+   "ref": [
+    73
+   ],
+   "noisy": [
+    14,
+    41
+   ],
+   "epileptic": [],
+   "n_bad": 3,
+   "n_clean": 94,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.010486577181208054,
+   "artifact_frac_any_ch_in_time": 0.010486577181208054
+  },
+  {
+   "patient": 11,
+   "n_samp": 19072,
+   "n_ch": 96,
+   "n_coords": 96,
+   "fs": 100,
+   "laterality": "lh",
+   "ref": [
+    1
+   ],
+   "noisy": [],
+   "epileptic": [
+    11,
+    18,
+    19,
+    20,
+    21,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    35,
+    36,
+    37,
+    38,
+    39,
+    47
+   ],
+   "n_bad": 18,
+   "n_clean": 78,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.008924514121923938,
+   "artifact_frac_any_ch_in_time": 0.022546140939597316
+  },
+  {
+   "patient": 12,
+   "n_samp": 19072,
+   "n_ch": 111,
+   "n_coords": 111,
+   "fs": 100,
+   "laterality": "rh",
+   "ref": [
+    108
+   ],
+   "noisy": [],
+   "epileptic": [],
+   "n_bad": 1,
+   "n_clean": 110,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.02130381220146321,
+   "artifact_frac_any_ch_in_time": 0.05767617449664429
+  },
+  {
+   "patient": 13,
+   "n_samp": 19072,
+   "n_ch": 94,
+   "n_coords": 94,
+   "fs": 100,
+   "laterality": "rh",
+   "ref": [
+    16
+   ],
+   "noisy": [
+    94
+   ],
+   "epileptic": [
+    8,
+    18,
+    19,
+    51,
+    79,
+    80,
+    85
+   ],
+   "n_bad": 9,
+   "n_clean": 85,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.028838087248322146,
+   "artifact_frac_any_ch_in_time": 0.028838087248322146
+  },
+  {
+   "patient": 14,
+   "n_samp": 19072,
+   "n_ch": 58,
+   "n_coords": 58,
+   "fs": 100,
+   "laterality": "lh",
+   "ref": [
+    6
+   ],
+   "noisy": [
+    25
+   ],
+   "epileptic": [
+    24,
+    31,
+    37,
+    38,
+    39,
+    40,
+    44,
+    45,
+    46,
+    50,
+    51,
+    52,
+    53,
+    55,
+    56,
+    57
+   ],
+   "n_bad": 18,
+   "n_clean": 40,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.04275992247165008,
+   "artifact_frac_any_ch_in_time": 0.18875838926174496
+  },
+  {
+   "patient": 15,
+   "n_samp": 19072,
+   "n_ch": 120,
+   "n_coords": 120,
+   "fs": 100,
+   "laterality": "lh",
+   "ref": [
+    1
+   ],
+   "noisy": [
+    47
+   ],
+   "epileptic": [
+    59,
+    63,
+    82,
+    91
+   ],
+   "n_bad": 6,
+   "n_clean": 114,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.0,
+   "artifact_frac_any_ch_in_time": 0.0
+  },
+  {
+   "patient": 16,
+   "n_samp": 19072,
+   "n_ch": 60,
+   "n_coords": 60,
+   "fs": 100,
+   "laterality": "lh",
+   "ref": [
+    51
+   ],
+   "noisy": [
+    26,
+    28
+   ],
+   "epileptic": [],
+   "n_bad": 3,
+   "n_clean": 57,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.0,
+   "artifact_frac_any_ch_in_time": 0.0
+  },
+  {
+   "patient": 17,
+   "n_samp": 19072,
+   "n_ch": 59,
+   "n_coords": 59,
+   "fs": 100,
+   "laterality": "lh",
+   "ref": [
+    56
+   ],
+   "noisy": [
+    55
+   ],
+   "epileptic": [
+    19,
+    24,
+    31,
+    36,
+    37,
+    41,
+    42
+   ],
+   "n_bad": 9,
+   "n_clean": 50,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.010442142532135138,
+   "artifact_frac_any_ch_in_time": 0.031459731543624164
+  },
+  {
+   "patient": 18,
+   "n_samp": 19072,
+   "n_ch": 128,
+   "n_coords": 128,
+   "fs": 100,
+   "laterality": "lh",
+   "ref": [
+    10
+   ],
+   "noisy": [
+    107,
+    108,
+    109,
+    114,
+    115,
+    116,
+    118,
+    124
+   ],
+   "epileptic": [],
+   "n_bad": 9,
+   "n_clean": 119,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.0,
+   "artifact_frac_any_ch_in_time": 0.0
+  },
+  {
+   "patient": 19,
+   "n_samp": 19072,
+   "n_ch": 98,
+   "n_coords": 98,
+   "fs": 100,
+   "laterality": "lh",
+   "ref": [],
+   "noisy": [
+    61,
+    98
+   ],
+   "epileptic": [
+    13,
+    20,
+    24,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    37,
+    39,
+    40,
+    41,
+    42,
+    73,
+    74,
+    75
+   ],
+   "n_bad": 19,
+   "n_clean": 79,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.06966083413231064,
+   "artifact_frac_any_ch_in_time": 0.12321728187919463
+  },
+  {
+   "patient": 20,
+   "n_samp": 19072,
+   "n_ch": 71,
+   "n_coords": 71,
+   "fs": 100,
+   "laterality": "rh",
+   "ref": [
+    43
+   ],
+   "noisy": [],
+   "epileptic": [
+    5,
+    10,
+    17,
+    25,
+    26,
+    41
+   ],
+   "n_bad": 7,
+   "n_clean": 64,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.0,
+   "artifact_frac_any_ch_in_time": 0.0
+  },
+  {
+   "patient": 21,
+   "n_samp": 19072,
+   "n_ch": 109,
+   "n_coords": 109,
+   "fs": 100,
+   "laterality": "rh",
+   "ref": [
+    5
+   ],
+   "noisy": [
+    31,
+    80,
+    81,
+    83,
+    84,
+    85,
+    87,
+    88,
+    89,
+    90,
+    91,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    100,
+    103,
+    106,
+    108,
+    109
+   ],
+   "epileptic": [
+    44,
+    70,
+    71,
+    73,
+    74,
+    77
+   ],
+   "n_bad": 29,
+   "n_clean": 80,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.033937065143771934,
+   "artifact_frac_any_ch_in_time": 0.11535234899328858
+  },
+  {
+   "patient": 22,
+   "n_samp": 19072,
+   "n_ch": 134,
+   "n_coords": 134,
+   "fs": 100,
+   "laterality": "lh",
+   "ref": [
+    42
+   ],
+   "noisy": [
+    41,
+    80,
+    84,
+    131,
+    132,
+    134
+   ],
+   "epileptic": [
+    98,
+    105,
+    125,
+    126
+   ],
+   "n_bad": 11,
+   "n_clean": 123,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.0029738054692978063,
+   "artifact_frac_any_ch_in_time": 0.010486577181208054
+  },
+  {
+   "patient": 23,
+   "n_samp": 19072,
+   "n_ch": 98,
+   "n_coords": 98,
+   "fs": 100,
+   "laterality": "lh",
+   "ref": [
+    1
+   ],
+   "noisy": [
+    21,
+    53,
+    56,
+    60,
+    84,
+    92
+   ],
+   "epileptic": [],
+   "n_bad": 7,
+   "n_clean": 91,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.0,
+   "artifact_frac_any_ch_in_time": 0.0
+  },
+  {
+   "patient": 24,
+   "n_samp": 19072,
+   "n_ch": 60,
+   "n_coords": 60,
+   "fs": 100,
+   "laterality": "lh",
+   "ref": [
+    19
+   ],
+   "noisy": [
+    10,
+    48
+   ],
+   "epileptic": [],
+   "n_bad": 3,
+   "n_clean": 57,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.0,
+   "artifact_frac_any_ch_in_time": 0.0
+  },
+  {
+   "patient": 25,
+   "n_samp": 19072,
+   "n_ch": 76,
+   "n_coords": 76,
+   "fs": 100,
+   "laterality": "rh",
+   "ref": [
+    62
+   ],
+   "noisy": [
+    53
+   ],
+   "epileptic": [],
+   "n_bad": 2,
+   "n_clean": 74,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.0,
+   "artifact_frac_any_ch_in_time": 0.0
+  },
+  {
+   "patient": 26,
+   "n_samp": 19072,
+   "n_ch": 81,
+   "n_coords": 81,
+   "fs": 100,
+   "laterality": "lh",
+   "ref": [
+    43
+   ],
+   "noisy": [],
+   "epileptic": [],
+   "n_bad": 1,
+   "n_clean": 80,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.0,
+   "artifact_frac_any_ch_in_time": 0.0
+  },
+  {
+   "patient": 27,
+   "n_samp": 19072,
+   "n_ch": 36,
+   "n_coords": 36,
+   "fs": 100,
+   "laterality": "lrh",
+   "ref": [],
+   "noisy": [],
+   "epileptic": [],
+   "n_bad": 0,
+   "n_clean": 36,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.06583240119313945,
+   "artifact_frac_any_ch_in_time": 0.07602768456375839
+  },
+  {
+   "patient": 28,
+   "n_samp": 19072,
+   "n_ch": 79,
+   "n_coords": 79,
+   "fs": 100,
+   "laterality": "rh",
+   "ref": [
+    52
+   ],
+   "noisy": [
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+   ],
+   "epileptic": [
+    3,
+    4,
+    8,
+    9,
+    16,
+    17,
+    24,
+    25
+   ],
+   "n_bad": 17,
+   "n_clean": 62,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.0,
+   "artifact_frac_any_ch_in_time": 0.0
+  },
+  {
+   "patient": 29,
+   "n_samp": 19072,
+   "n_ch": 250,
+   "n_coords": 250,
+   "fs": 100,
+   "laterality": "rh",
+   "ref": [
+    121
+   ],
+   "noisy": [
+    45,
+    46,
+    48,
+    49,
+    50,
+    68,
+    80,
+    161,
+    162,
+    185,
+    186
+   ],
+   "epileptic": [],
+   "n_bad": 12,
+   "n_clean": 238,
+   "n_nonfinite": 0,
+   "artifact_frac": 0.012353187919463087,
+   "artifact_frac_any_ch_in_time": 0.07078439597315436
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+# raw data (Bellier HFA from Zenodo 7876019; ds006910 EDFs from OpenNeuro) - download, don't commit
+data/
+# contains the song's audio (copyrighted recording)
+phase0/thewall1_clicks.wav
+*.wav
+# personal
+report/email_draft_asano.md
+# python
+__pycache__/
+*.pyc

@@ -1,0 +1,17 @@
+{
+ "SMC_B_half": false,
+ "SMC_B_half_label": null,
+ "SMC_B_bar": false,
+ "SMC_B_bar_label": null,
+ "SMC_C": false,
+ "SMC_C_label": null,
+ "IFG_B_half": false,
+ "IFG_B_half_label": null,
+ "IFG_B_bar": false,
+ "IFG_B_bar_label": null,
+ "IFG_C": false,
+ "IFG_C_label": null,
+ "STG_control_B_half": "none",
+ "STG_control_B_bar": "locked",
+ "STG_control_C": "beatband_only"
+}

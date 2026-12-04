@@ -1,0 +1,454 @@
+[
+ {
+  "sub": "sub-01",
+  "ses": "ses-01",
+  "edf_mb": 56.8,
+  "n_el": 75,
+  "n_ch": 128,
+  "types": {
+   "ECOG": 128
+  },
+  "status": {
+   "bad": 45,
+   "good": 83
+  },
+  "fs": 1000,
+  "all": {
+   "other": 49,
+   "STG": 8,
+   "precentral": 13,
+   "IFG": 5
+  },
+  "good": {
+   "other": 48,
+   "STG": 8,
+   "precentral": 13,
+   "IFG": 5
+  },
+  "task": "game"
+ },
+ {
+  "sub": "sub-01",
+  "ses": "ses-02",
+  "edf_mb": 56.8,
+  "n_el": 75,
+  "n_ch": 128,
+  "types": {
+   "ECOG": 128
+  },
+  "status": {
+   "bad": 45,
+   "good": 83
+  },
+  "fs": 1000,
+  "all": {
+   "other": 49,
+   "STG": 8,
+   "precentral": 13,
+   "IFG": 5
+  },
+  "good": {
+   "other": 48,
+   "STG": 8,
+   "precentral": 13,
+   "IFG": 5
+  },
+  "task": "game"
+ },
+ {
+  "sub": "sub-02",
+  "ses": "ses-01",
+  "edf_mb": 58.0,
+  "n_el": 106,
+  "n_ch": 128,
+  "types": {
+   "ECOG": 128
+  },
+  "status": {
+   "good": 89,
+   "bad": 39
+  },
+  "fs": 1000,
+  "all": {
+   "other": 81,
+   "precentral": 14,
+   "IFG": 2,
+   "STG": 9
+  },
+  "good": {
+   "other": 66,
+   "precentral": 12,
+   "IFG": 2,
+   "STG": 9
+  },
+  "task": "game"
+ },
+ {
+  "sub": "sub-02",
+  "ses": "ses-02",
+  "edf_mb": 58.0,
+  "n_el": 106,
+  "n_ch": 128,
+  "types": {
+   "ECOG": 128
+  },
+  "status": {
+   "good": 89,
+   "bad": 39
+  },
+  "fs": 1000,
+  "all": {
+   "other": 81,
+   "precentral": 14,
+   "IFG": 2,
+   "STG": 9
+  },
+  "good": {
+   "other": 66,
+   "precentral": 12,
+   "IFG": 2,
+   "STG": 9
+  },
+  "task": "game"
+ },
+ {
+  "sub": "sub-03",
+  "ses": "ses-01",
+  "edf_mb": 55.7,
+  "n_el": 118,
+  "n_ch": 128,
+  "types": {
+   "ECOG": 128
+  },
+  "status": {
+   "good": 105,
+   "bad": 23
+  },
+  "fs": 1000,
+  "all": {
+   "other": 97,
+   "STG": 1,
+   "precentral": 8,
+   "SMA": 12
+  },
+  "good": {
+   "other": 85,
+   "STG": 1,
+   "precentral": 7,
+   "SMA": 12
+  },
+  "task": "game"
+ },
+ {
+  "sub": "sub-03",
+  "ses": "ses-02",
+  "edf_mb": 55.7,
+  "n_el": 118,
+  "n_ch": 128,
+  "types": {
+   "ECOG": 128
+  },
+  "status": {
+   "good": 105,
+   "bad": 23
+  },
+  "fs": 1000,
+  "all": {
+   "other": 97,
+   "STG": 1,
+   "precentral": 8,
+   "SMA": 12
+  },
+  "good": {
+   "other": 85,
+   "STG": 1,
+   "precentral": 7,
+   "SMA": 12
+  },
+  "task": "game"
+ },
+ {
+  "sub": "sub-04",
+  "ses": "ses-01",
+  "edf_mb": 54.5,
+  "n_el": 110,
+  "n_ch": 128,
+  "types": {
+   "ECOG": 128
+  },
+  "status": {
+   "bad": 64,
+   "good": 64
+  },
+  "fs": 1000,
+  "all": {
+   "other": 84,
+   "precentral": 13,
+   "IFG": 4,
+   "STG": 9
+  },
+  "good": {
+   "other": 40,
+   "precentral": 13,
+   "IFG": 2,
+   "STG": 9
+  },
+  "task": "game"
+ },
+ {
+  "sub": "sub-04",
+  "ses": "ses-02",
+  "edf_mb": 54.5,
+  "n_el": 110,
+  "n_ch": 128,
+  "types": {
+   "ECOG": 128
+  },
+  "status": {
+   "bad": 64,
+   "good": 64
+  },
+  "fs": 1000,
+  "all": {
+   "other": 84,
+   "precentral": 13,
+   "IFG": 4,
+   "STG": 9
+  },
+  "good": {
+   "other": 40,
+   "precentral": 13,
+   "IFG": 2,
+   "STG": 9
+  },
+  "task": "game"
+ },
+ {
+  "sub": "sub-05",
+  "ses": "ses-01",
+  "edf_mb": 50.9,
+  "n_el": 128,
+  "n_ch": 128,
+  "types": {
+   "ECOG": 128
+  },
+  "status": {
+   "good": 114,
+   "bad": 14
+  },
+  "fs": 1000,
+  "all": {
+   "other": 109,
+   "precentral": 4,
+   "IFG": 5,
+   "STG": 1,
+   "SMA": 9
+  },
+  "good": {
+   "other": 99,
+   "precentral": 4,
+   "STG": 1,
+   "IFG": 3,
+   "SMA": 7
+  },
+  "task": "game"
+ },
+ {
+  "sub": "sub-05",
+  "ses": "ses-02",
+  "edf_mb": 50.9,
+  "n_el": 128,
+  "n_ch": 128,
+  "types": {
+   "ECOG": 128
+  },
+  "status": {
+   "good": 114,
+   "bad": 14
+  },
+  "fs": 1000,
+  "all": {
+   "other": 109,
+   "precentral": 4,
+   "IFG": 5,
+   "STG": 1,
+   "SMA": 9
+  },
+  "good": {
+   "other": 99,
+   "precentral": 4,
+   "STG": 1,
+   "IFG": 3,
+   "SMA": 7
+  },
+  "task": "game"
+ },
+ {
+  "sub": "sub-06",
+  "ses": "ses-01",
+  "edf_mb": 35.3,
+  "n_el": 95,
+  "n_ch": 110,
+  "types": {
+   "ECOG": 110
+  },
+  "status": {
+   "bad": 31,
+   "good": 79
+  },
+  "fs": 1000,
+  "all": {
+   "other": 87,
+   "precentral": 1,
+   "SMA": 7
+  },
+  "good": {
+   "other": 71,
+   "precentral": 1,
+   "SMA": 7
+  },
+  "task": "game"
+ },
+ {
+  "sub": "sub-06",
+  "ses": "ses-02",
+  "edf_mb": 48.8,
+  "n_el": 95,
+  "n_ch": 110,
+  "types": {
+   "ECOG": 110
+  },
+  "status": {
+   "bad": 31,
+   "good": 79
+  },
+  "fs": 1000,
+  "all": {
+   "other": 87,
+   "precentral": 1,
+   "SMA": 7
+  },
+  "good": {
+   "other": 71,
+   "precentral": 1,
+   "SMA": 7
+  },
+  "task": "game"
+ },
+ {
+  "sub": "sub-07",
+  "ses": "ses-01",
+  "edf_mb": 62.6,
+  "n_el": 120,
+  "n_ch": 128,
+  "types": {
+   "ECOG": 128
+  },
+  "status": {
+   "good": 106,
+   "bad": 22
+  },
+  "fs": 1000,
+  "all": {
+   "STG": 1,
+   "precentral": 9,
+   "other": 100,
+   "SMA": 10
+  },
+  "good": {
+   "STG": 1,
+   "precentral": 8,
+   "other": 87,
+   "SMA": 10
+  },
+  "task": "game"
+ },
+ {
+  "sub": "sub-07",
+  "ses": "ses-02",
+  "edf_mb": 62.6,
+  "n_el": 120,
+  "n_ch": 128,
+  "types": {
+   "ECOG": 128
+  },
+  "status": {
+   "good": 106,
+   "bad": 22
+  },
+  "fs": 1000,
+  "all": {
+   "STG": 1,
+   "precentral": 9,
+   "other": 100,
+   "SMA": 10
+  },
+  "good": {
+   "STG": 1,
+   "precentral": 8,
+   "other": 87,
+   "SMA": 10
+  },
+  "task": "game"
+ },
+ {
+  "sub": "sub-08",
+  "ses": "ses-01",
+  "edf_mb": 54.8,
+  "n_el": 110,
+  "n_ch": 112,
+  "types": {
+   "ECOG": 112
+  },
+  "status": {
+   "bad": 17,
+   "good": 95
+  },
+  "fs": 1000,
+  "all": {
+   "other": 69,
+   "IFG": 17,
+   "SMA": 7,
+   "precentral": 6,
+   "STG": 11
+  },
+  "good": {
+   "other": 57,
+   "IFG": 16,
+   "SMA": 7,
+   "precentral": 5,
+   "STG": 9
+  },
+  "task": "game"
+ },
+ {
+  "sub": "sub-08",
+  "ses": "ses-02",
+  "edf_mb": 41.3,
+  "n_el": 110,
+  "n_ch": 112,
+  "types": {
+   "ECOG": 112
+  },
+  "status": {
+   "bad": 17,
+   "good": 95
+  },
+  "fs": 1000,
+  "all": {
+   "other": 69,
+   "IFG": 17,
+   "SMA": 7,
+   "precentral": 6,
+   "STG": 11
+  },
+  "good": {
+   "other": 57,
+   "IFG": 16,
+   "SMA": 7,
+   "precentral": 5,
+   "STG": 9
+  },
+  "task": "game"
+ }
+]

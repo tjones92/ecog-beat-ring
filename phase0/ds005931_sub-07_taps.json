@@ -1,0 +1,13 @@
+{
+ "taps": 235,
+ "span_s": 307.1,
+ "gaps_gt5s": 5,
+ "ioi_within_median_s": 0.941,
+ "ioi_q10_q90": [
+  0.641,
+  1.498
+ ],
+ "cv_within": 0.398,
+ "lag1_autocorr": 0.269,
+ "implied_rate_bpm": 63.8
+}

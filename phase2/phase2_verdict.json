@@ -1,0 +1,11 @@
+{
+ "STG_positive_control_main": "ring",
+ "SMC_clock_ring": false,
+ "SMC_clock_ring_label": null,
+ "SMC_main": "none",
+ "SMC_trfx": "none",
+ "IFG_clock_ring": false,
+ "IFG_clock_ring_label": null,
+ "IFG_main": "none",
+ "IFG_trfx": "none"
+}
