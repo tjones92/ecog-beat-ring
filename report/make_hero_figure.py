@@ -59,11 +59,11 @@ for reg, ls in (("SMC", "-"), ("IFG", "--")):
                 label=f"{reg}, {'raw signal' if an == 'main' else 'after sound model (TRF600)'}")
 ax.axhline(80, color=MUTED, lw=0.8, ls=":")
 ax.text(0.011, 82, "80%", color=MUTED, fontsize=7.5)
-ax.set(xlabel="Planted clock ring, loop RMS (channel SD)", ylabel="Called “ring” (%)", ylim=(-3, 103), xlim=(0, 0.105))
+ax.set(xlabel="Simulated clock, trajectory RMS (channel SD)", ylabel="Detection rate (%)", ylim=(-3, 103), xlim=(0, 0.105))
 grid_y(ax)
 ax.legend(loc="lower right")
-ax.text(0.003, 60, "no plant: 0/300 rings\n(substrate, all regions)", color=INK2, fontsize=7.2)
-panel_letter(ax, "A", "Blind sensitivity on planted clocks")
+ax.text(0.003, 60, "background only: 0/300\n(all regions)", color=INK2, fontsize=7.2)
+panel_letter(ax, "A", "Blind sensitivity on simulated clocks")
 
 # ---------------------------------------------------------------- A bottom: clock vs sound
 ax = fig.add_subplot(gs[1, 0])
@@ -90,7 +90,7 @@ for yi, (lab, (r, txt), col) in zip(y, rows):
     ax.text(0.5, yi + 0.27, lab, va="bottom", fontsize=7.4, color=INK)
 ax.set_yticks([])
 ax.spines["left"].set_visible(False)
-ax.set(xlim=(0, 115), xlabel="Called “ring” (%)")
+ax.set(xlim=(0, 115), xlabel="Rotational detection rate (%)")
 ax.xaxis.grid(True, color=GRID, lw=0.6)
 ax.set_axisbelow(True)
 sub_title(ax, "Sound removed, clock kept (SMC + IFG)")
@@ -124,9 +124,9 @@ ax.axvline(0, color=GRID, lw=0.6)
 ax.set_aspect("equal", adjustable="datalim")
 ax.set(xlabel="Held-out PC1 (per-channel SD)", ylabel="Held-out PC2 (per-channel SD)")
 ax.legend(loc="lower left", fontsize=6.6)
-ax.text(0.98, 0.98, "plane fit on odd blocks,\nloop from even blocks;\ndot = beat onset", transform=ax.transAxes,
+ax.text(0.98, 0.98, "plane fit on odd blocks,\ntrajectory from even blocks;\ndot = beat onset", transform=ax.transAxes,
         ha="right", va="top", fontsize=6.8, color=INK2)
-panel_letter(ax, "B", "Real data: one ring, and it is sound")
+panel_letter(ax, "B", "Real data: the only rotation is acoustic")
 
 # ---------------------------------------------------------------- B bottom: p-values
 ax = fig.add_subplot(gs[1, 1])
@@ -152,11 +152,11 @@ ax.set_xticks(range(i), labs, fontsize=6.8)
 for xv in (2.5, 5.5):
     ax.axvline(xv, color=GRID, lw=0.8)
 ax.legend(loc="center left", bbox_to_anchor=(0.0, 0.42), fontsize=6.9)
-sub_title(ax, "Phase 2 (pre-registered): only STG raw passes")
+sub_title(ax, "Phase 2 (locked): only raw STG passes")
 
 # ---------------------------------------------------------------- C top: limits per test
 ax = fig.add_subplot(gs[0, 2])
-tests = ["Beat ring\n(Phase 2)", "Half-bar\nring", "Bar ring", "Grid-free\n(drifting pulse)"]
+tests = ["Beat level\n(Phase 2)", "Half-bar\nlevel", "Bar level", "Grid-free\n(drifting pulse)"]
 lim = {"SMC": [0.048, 0.06, 0.07, 0.15], "IFG": [0.068, 0.075, 0.09, 0.29]}
 x = np.arange(len(tests))
 for k, (reg, col) in enumerate((("SMC", BLUE), ("IFG", AQUA))):
@@ -180,7 +180,7 @@ for reg, ls in (("SMC", "-"), ("IFG", "--")):
         g = g.groupby("amp").outcome.apply(lambda o: 100 * (o == "ring").mean())
         ax.plot(g.index, g.values, ls, color=col, marker="o", ms=3.5, lw=1.8, label=f"{reg}, {lab}")
 ax.axhline(80, color=MUTED, lw=0.8, ls=":")
-ax.set(xlabel="Planted drifting pulse (channel SD)", ylabel="Called “ring” (%)", ylim=(-3, 103))
+ax.set(xlabel="Simulated drifting pulse (channel SD)", ylabel="Detection rate (%)", ylim=(-3, 103))
 grid_y(ax)
 ax.legend(loc="upper left", fontsize=6.8)
 sub_title(ax, "A pulse that drifts against the song")
